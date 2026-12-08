@@ -72,8 +72,8 @@ def main():
     for name in ("UAV-VisLoc", "RS-Agent"):
         link = f"- **[{name}](https://github.com/IntelliSensing/{name})**"
         updated, matches = re.subn(
-            rf"^{re.escape(link)} \[[\d,]+🌟\]",
-            f"{link} [{stars[name]:,}🌟]",
+            rf"^{re.escape(link)} \([\d,]+ stars\)",
+            f"{link} ({stars[name]:,} stars)",
             updated,
             flags=re.MULTILINE,
         )
