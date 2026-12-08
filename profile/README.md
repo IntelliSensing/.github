@@ -31,10 +31,10 @@ We are a research group in the School of Information and Communication Engineeri
 
 - **[UAV-VisLoc](https://github.com/IntelliSensing/UAV-VisLoc)** — Large-scale dataset for UAV visual localization. [![UAV-VisLoc stars](https://img.shields.io/github/stars/IntelliSensing/UAV-VisLoc?style=social)](https://github.com/IntelliSensing/UAV-VisLoc/stargazers)
 - **[RS-Agent](https://github.com/IntelliSensing/RS-Agent)** — An intelligent agent that automates remote sensing tasks. [![RS-Agent stars](https://img.shields.io/github/stars/IntelliSensing/RS-Agent?style=social)](https://github.com/IntelliSensing/RS-Agent/stargazers)
-- **[Ground3](https://github.com/IntelliSensing/Ground3)** — Reference-guided object detection across optical, SAR, and text inputs. *(AAAI 2027)*
-- **[StructGeo](https://github.com/IntelliSensing/StructGeo)** — Scene structure consistency for UAV–satellite geolocalization. *(AAAI 2027)*
-- **[HiRS-Agent](https://github.com/IntelliSensing/HiRS-Agent)** — A hierarchical multi-agent system for long-horizon remote sensing tasks. *(ACM Multimedia 2026)*
-- **[GeoChrono](https://github.com/IntelliSensing/GeoChrono)** — A benchmark for long-term temporal understanding in remote sensing. *(ACM Multimedia 2026)*
-- **[Self-in-Space](https://github.com/IntelliSensing/Self-in-Space)** — A benchmark for self-awareness and spatial cognition in UAV embodied intelligence. *(ACM Multimedia 2026)*
+- **[Ground3](https://github.com/IntelliSensing/Ground3)** — Reference-guided object detection across optical, SAR, and text inputs. <img src="https://img.shields.io/badge/AAAI%202027-e5e7eb?style=flat-square" alt="AAAI 2027" height="16">
+- **[StructGeo](https://github.com/IntelliSensing/StructGeo)** — Scene structure consistency for UAV–satellite geolocalization. <img src="https://img.shields.io/badge/AAAI%202027-e5e7eb?style=flat-square" alt="AAAI 2027" height="16">
+- **[HiRS-Agent](https://github.com/IntelliSensing/HiRS-Agent)** — A hierarchical multi-agent system for long-horizon remote sensing tasks. <img src="https://img.shields.io/badge/ACM%20MM%202026-e5e7eb?style=flat-square" alt="ACM Multimedia 2026" height="16">
+- **[GeoChrono](https://github.com/IntelliSensing/GeoChrono)** — A benchmark for long-term temporal understanding in remote sensing. <img src="https://img.shields.io/badge/ACM%20MM%202026-e5e7eb?style=flat-square" alt="ACM Multimedia 2026" height="16">
+- **[Self-in-Space](https://github.com/IntelliSensing/Self-in-Space)** — A benchmark for self-awareness and spatial cognition in UAV embodied intelligence. <img src="https://img.shields.io/badge/ACM%20MM%202026-e5e7eb?style=flat-square" alt="ACM Multimedia 2026" height="16">
 
 Questions about our research or joining the lab? [Contact us](https://intellisensing.github.io/contact/).
