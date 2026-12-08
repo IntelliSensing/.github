@@ -30,14 +30,14 @@ We are a research group in the School of Information and Communication Engineeri
 
 <!-- research-repositories:start -->
 
-**519 GitHub stars across 10 research repositories**
+**520 GitHub stars across 10 research repositories**
 
 | Project | Code or data | Stars |
 | --- | --- | ---: |
 | [UAV-VisLoc](https://github.com/IntelliSensing/UAV-VisLoc) | Large-scale dataset for UAV visual localization | 304 |
 | [RS-Agent](https://github.com/IntelliSensing/RS-Agent) | Intelligent agent for automating remote sensing tasks | 144 |
 | [Self-in-Space](https://github.com/IntelliSensing/Self-in-Space) | Benchmark for spatial cognition in UAV embodied intelligence | 29 |
-| [GeoChrono](https://github.com/IntelliSensing/GeoChrono) | Benchmark for long-term temporal understanding in remote sensing | 12 |
+| [GeoChrono](https://github.com/IntelliSensing/GeoChrono) | Benchmark for long-term temporal understanding in remote sensing | 13 |
 | [UniRS](https://github.com/IntelliSensing/UniRS) | Vision-language models for multi-temporal remote sensing | 9 |
 | [Ground3](https://github.com/IntelliSensing/Ground3) | Multimodal reference-guided grounding in remote sensing | 7 |
 | [HiRS-Agent](https://github.com/IntelliSensing/HiRS-Agent) | Hierarchical multi-agent system for long-horizon remote sensing tasks | 7 |
