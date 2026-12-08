@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<p align="center"><sub>IntelliSense Lab at Beijing University of Posts and Telecommunications</sub></p>
+<p align="center">IntelliSense Lab at Beijing University of Posts and Telecommunications</p>
 
 <p align="center">
   <a href="https://intellisensing.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8F%A0%20Website-175593?style=flat-square" alt="Website"></a>
