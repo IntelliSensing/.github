@@ -2,7 +2,6 @@
 
 import json
 import os
-import re
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -69,16 +68,6 @@ def main():
         f'alt="{total:,} GitHub stars across our paper and dataset repositories"></a>'
     )
     updated = f"{before}{START}\n  {badge}\n  {END}{after}"
-    for name in ("UAV-VisLoc", "RS-Agent"):
-        link = f"- **[{name}](https://github.com/IntelliSensing/{name})**"
-        updated, matches = re.subn(
-            rf"^{re.escape(link)} \([\d,]+ stars\)",
-            f"{link} ({stars[name]:,} stars)",
-            updated,
-            flags=re.MULTILINE,
-        )
-        if matches != 1:
-            raise SystemExit(f"Expected one featured star count for {name}.")
     if updated != readme:
         PROFILE.write_text(updated, encoding="utf-8")
     print(f"{total:,} GitHub stars across {len(PROJECTS)} research repositories")

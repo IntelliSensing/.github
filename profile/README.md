@@ -29,20 +29,12 @@ We are a research group in the School of Information and Communication Engineeri
 
 ## Featured Projects
 
-### Most-starred projects
-
-- **[UAV-VisLoc](https://github.com/IntelliSensing/UAV-VisLoc)** (304 stars) — Large-scale dataset for UAV visual localization.
-- **[RS-Agent](https://github.com/IntelliSensing/RS-Agent)** (144 stars) — An intelligent agent that automates remote sensing tasks.
-
-### AAAI 2027
-
-- **[Ground3](https://github.com/IntelliSensing/Ground3)** — Reference-guided object detection across optical, SAR, and text inputs.
-- **[StructGeo](https://github.com/IntelliSensing/StructGeo)** — Scene structure consistency for UAV–satellite geolocalization.
-
-### ACM Multimedia 2026
-
-- **[HiRS-Agent](https://github.com/IntelliSensing/HiRS-Agent)** — A hierarchical multi-agent system for long-horizon remote sensing tasks.
-- **[GeoChrono](https://github.com/IntelliSensing/GeoChrono)** — A benchmark for long-term temporal understanding in remote sensing.
-- **[Self-in-Space](https://github.com/IntelliSensing/Self-in-Space)** — A benchmark for self-awareness and spatial cognition in UAV embodied intelligence.
+- **[UAV-VisLoc](https://github.com/IntelliSensing/UAV-VisLoc)** — Large-scale dataset for UAV visual localization. [![UAV-VisLoc stars](https://img.shields.io/github/stars/IntelliSensing/UAV-VisLoc?style=social)](https://github.com/IntelliSensing/UAV-VisLoc/stargazers)
+- **[RS-Agent](https://github.com/IntelliSensing/RS-Agent)** — An intelligent agent that automates remote sensing tasks. [![RS-Agent stars](https://img.shields.io/github/stars/IntelliSensing/RS-Agent?style=social)](https://github.com/IntelliSensing/RS-Agent/stargazers)
+- **[Ground3](https://github.com/IntelliSensing/Ground3)** — Reference-guided object detection across optical, SAR, and text inputs. *(AAAI 2027)*
+- **[StructGeo](https://github.com/IntelliSensing/StructGeo)** — Scene structure consistency for UAV–satellite geolocalization. *(AAAI 2027)*
+- **[HiRS-Agent](https://github.com/IntelliSensing/HiRS-Agent)** — A hierarchical multi-agent system for long-horizon remote sensing tasks. *(ACM Multimedia 2026)*
+- **[GeoChrono](https://github.com/IntelliSensing/GeoChrono)** — A benchmark for long-term temporal understanding in remote sensing. *(ACM Multimedia 2026)*
+- **[Self-in-Space](https://github.com/IntelliSensing/Self-in-Space)** — A benchmark for self-awareness and spatial cognition in UAV embodied intelligence. *(ACM Multimedia 2026)*
 
 Questions about our research or joining the lab? [Contact us](https://intellisensing.github.io/contact/).
