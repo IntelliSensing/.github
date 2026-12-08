@@ -61,11 +61,13 @@ def main():
         raise SystemExit(f"Expected public repositories missing: {', '.join(sorted(missing))}")
 
     total = sum(stars[name] for name in PROJECTS)
-    summary = (
-        f"**{total:,} GitHub stars** across our paper and dataset repositories"
-        " · [Browse repositories](https://github.com/orgs/IntelliSensing/repositories)"
+    badge = (
+        '<a href="https://github.com/orgs/IntelliSensing/repositories">'
+        f'<img src="https://img.shields.io/badge/GitHub%20Stars-{total:,}-9C5700'
+        '?style=flat-square&amp;logo=github" '
+        f'alt="{total:,} GitHub stars across our paper and dataset repositories"></a>'
     )
-    updated = f"{before}{START}\n\n{summary}\n\n{END}{after}"
+    updated = f"{before}{START}\n  {badge}\n  {END}{after}"
     if updated != readme:
         PROFILE.write_text(updated, encoding="utf-8")
     print(f"{total:,} GitHub stars across {len(PROJECTS)} research repositories")
