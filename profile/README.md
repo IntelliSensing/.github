@@ -37,4 +37,6 @@ We are a research group in the School of Information and Communication Engineeri
 - **[GeoChrono](https://github.com/IntelliSensing/GeoChrono)** — A benchmark for long-term temporal understanding in remote sensing. <img src="https://img.shields.io/badge/ACM%20MM%202026-28766F?style=flat" alt="ACM Multimedia 2026" height="20">
 - **[Self-in-Space](https://github.com/IntelliSensing/Self-in-Space)** — A benchmark for self-awareness and spatial cognition in UAV embodied intelligence. <img src="https://img.shields.io/badge/ACM%20MM%202026-28766F?style=flat" alt="ACM Multimedia 2026" height="20">
 
-## [Contact Us](https://intellisensing.github.io/contact/)
+## Contact Us
+
+For research inquiries or questions about joining the lab, please visit our [contact page](https://intellisensing.github.io/contact/).
