@@ -20,7 +20,7 @@
 
 We are a research group in the School of Information and Communication Engineering at BUPT. We bring together vision, language, and observations from air and space to build systems that perceive and reason.
 
-## Research areas
+## Research Areas
 
 - [Multimodal large language models](https://intellisensing.github.io/research/?direction=multimodal-llms) — Joint modeling of vision, language, and knowledge.
 - [Agents](https://intellisensing.github.io/research/?direction=agent) — Task planning, tool use, and multi-agent collaboration.
