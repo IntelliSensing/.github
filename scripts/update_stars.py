@@ -70,7 +70,7 @@ def main():
     )
     updated = f"{before}{START}\n  {badge}\n  {END}{after}"
     for name in ("UAV-VisLoc", "RS-Agent"):
-        link = f"- [{name}](https://github.com/IntelliSensing/{name})"
+        link = f"- **[{name}](https://github.com/IntelliSensing/{name})**"
         updated, matches = re.subn(
             rf"^{re.escape(link)} \[[\d,]+🌟\]",
             f"{link} [{stars[name]:,}🌟]",

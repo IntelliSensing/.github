@@ -29,12 +29,28 @@ We are a research group in the School of Information and Communication Engineeri
 
 ## Featured Projects
 
-- [UAV-VisLoc](https://github.com/IntelliSensing/UAV-VisLoc) [304🌟] Large-scale dataset for UAV visual localization.
-- [RS-Agent](https://github.com/IntelliSensing/RS-Agent) [144🌟] An intelligent agent that automates remote sensing tasks.
-- [Ground3](https://github.com/IntelliSensing/Ground3) [AAAI'27] Reference-guided object detection across optical, SAR, and text inputs.
-- [StructGeo](https://github.com/IntelliSensing/StructGeo) [AAAI'27] Scene structure consistency for UAV–satellite geolocalization.
-- [HiRS-Agent](https://github.com/IntelliSensing/HiRS-Agent) [MM'26] A hierarchical multi-agent system for long-horizon remote sensing tasks.
-- [GeoChrono](https://github.com/IntelliSensing/GeoChrono) [MM'26] A benchmark for long-term temporal understanding in remote sensing.
-- [Self-in-Space](https://github.com/IntelliSensing/Self-in-Space) [MM'26] A benchmark for self-awareness and spatial cognition in UAV embodied intelligence.
+- **[UAV-VisLoc](https://github.com/IntelliSensing/UAV-VisLoc)** [304🌟]<br>
+  Large-scale dataset for UAV visual localization.
+
+- **[RS-Agent](https://github.com/IntelliSensing/RS-Agent)** [144🌟]<br>
+  An intelligent agent that automates remote sensing tasks.
+
+- **[Ground3](https://github.com/IntelliSensing/Ground3)** ![AAAI 2027][aaai-2027]<br>
+  Reference-guided object detection across optical, SAR, and text inputs.
+
+- **[StructGeo](https://github.com/IntelliSensing/StructGeo)** ![AAAI 2027][aaai-2027]<br>
+  Scene structure consistency for UAV–satellite geolocalization.
+
+- **[HiRS-Agent](https://github.com/IntelliSensing/HiRS-Agent)** ![ACM Multimedia 2026][acm-mm-2026]<br>
+  A hierarchical multi-agent system for long-horizon remote sensing tasks.
+
+- **[GeoChrono](https://github.com/IntelliSensing/GeoChrono)** ![ACM Multimedia 2026][acm-mm-2026]<br>
+  A benchmark for long-term temporal understanding in remote sensing.
+
+- **[Self-in-Space](https://github.com/IntelliSensing/Self-in-Space)** ![ACM Multimedia 2026][acm-mm-2026]<br>
+  A benchmark for self-awareness and spatial cognition in UAV embodied intelligence.
 
 Questions about our research or joining the lab? [Contact us](https://intellisensing.github.io/contact/).
+
+[aaai-2027]: https://img.shields.io/badge/AAAI%202027-65429D?style=flat-square
+[acm-mm-2026]: https://img.shields.io/badge/ACM%20Multimedia%202026-126D69?style=flat-square
