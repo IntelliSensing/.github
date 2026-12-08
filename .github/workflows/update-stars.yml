@@ -1,0 +1,32 @@
+name: Refresh research repository stars
+
+on:
+  schedule:
+    - cron: '23 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-profile-stars
+
+jobs:
+  update-stars:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - name: Update organization profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_stars.py
+      - name: Commit updated counts
+        run: |
+          if git diff --quiet -- profile/README.md; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profile/README.md
+          git commit -m 'Update research repository star counts'
+          git push
