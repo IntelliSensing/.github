@@ -12,16 +12,16 @@ END = "<!-- research-repositories:end -->"
 
 # Paper projects with publicly released code, datasets, or benchmark materials.
 PROJECTS = {
-    "UAV-VisLoc": "Large-scale dataset for UAV visual localization",
-    "RS-Agent": "Intelligent agent for automating remote sensing tasks",
-    "Self-in-Space": "Benchmark for spatial cognition in UAV embodied intelligence",
-    "GeoChrono": "Benchmark for long-term temporal understanding in remote sensing",
-    "UniRS": "Vision-language models for multi-temporal remote sensing",
-    "HiRS-Agent": "Hierarchical multi-agent system for long-horizon remote sensing tasks",
-    "Ground3": "Multimodal reference-guided grounding in remote sensing",
-    "BTCChat": "Multimodal change captioning for bitemporal remote sensing images",
-    "Graph-RHO": "Critical-path-aware graph networks for job-shop scheduling",
-    "StructGeo": "Scene structure consistency for UAV–satellite geolocalization",
+    "UAV-VisLoc",
+    "RS-Agent",
+    "Self-in-Space",
+    "GeoChrono",
+    "UniRS",
+    "HiRS-Agent",
+    "Ground3",
+    "BTCChat",
+    "Graph-RHO",
+    "StructGeo",
 }
 
 
@@ -56,26 +56,19 @@ def main():
         raise SystemExit("Expected one research repository section in the profile README.")
 
     stars = public_repositories()
-    missing = PROJECTS.keys() - stars.keys()
+    missing = PROJECTS - stars.keys()
     if missing:
         raise SystemExit(f"Expected public repositories missing: {', '.join(sorted(missing))}")
 
     total = sum(stars[name] for name in PROJECTS)
-    lines = [
-        f"**{total:,} GitHub stars across {len(PROJECTS)} research repositories**",
-        "",
-        "| Project | Code or data | Stars |",
-        "| --- | --- | ---: |",
-    ]
-    for name in sorted(PROJECTS, key=lambda name: (-stars[name], name.lower())):
-        link = f"[{name}](https://github.com/IntelliSensing/{name})"
-        lines.append(f"| {link} | {PROJECTS[name]} | {stars[name]:,} |")
-
-    section = "\n\n" + "\n".join(lines) + "\n\n"
-    updated = before + START + section + END + after
+    summary = (
+        f"**{total:,} GitHub stars** across our paper and dataset repositories"
+        " · [Browse repositories](https://github.com/orgs/IntelliSensing/repositories)"
+    )
+    updated = f"{before}{START}\n\n{summary}\n\n{END}{after}"
     if updated != readme:
         PROFILE.write_text(updated, encoding="utf-8")
-    print(lines[0])
+    print(f"{total:,} GitHub stars across {len(PROJECTS)} research repositories")
 
 
 if __name__ == "__main__":
