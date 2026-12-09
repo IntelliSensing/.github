@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://intellisensing.github.io/">
-    <img src="intellisense-lab-wordmark-bold.jpg" alt="IntelliSense Lab" width="100%">
+    <img src="intellisense-lab-wordmark.jpg" alt="IntelliSense Lab" width="100%">
   </a>
 </p>
 
