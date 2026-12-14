@@ -14,7 +14,7 @@
   <a href="https://intellisensing.github.io/our-team/"><img src="https://img.shields.io/badge/%F0%9F%91%A5%20Team-126D69?style=flat-square" alt="Team"></a>
   <a href="https://intellisensing.github.io/join-us/"><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F%20Join%20Us-A13D5B?style=flat-square" alt="Join Us"></a>
   <!-- research-repositories:start -->
-  <a href="https://github.com/orgs/IntelliSensing/repositories"><img src="https://img.shields.io/badge/GitHub%20Stars-521-9C5700?style=flat-square&amp;logo=github" alt="521 GitHub stars across our paper and dataset repositories"></a>
+  <a href="https://github.com/orgs/IntelliSensing/repositories"><img src="https://img.shields.io/badge/GitHub%20Stars-538-9C5700?style=flat-square&amp;logo=github" alt="538 GitHub stars across our paper and dataset repositories"></a>
   <!-- research-repositories:end -->
 </p>
 
